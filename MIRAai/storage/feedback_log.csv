@@ -1,0 +1,8 @@
+timestamp,model,rating,question,answer_preview
+"2026-06-04 16:04:09",gpt-4o-mini,up,"Como criar uma nova estação?","Para criar uma nova estação, os administradores podem usar o botão “Add Station”, localizado no canto superior direito da página da seção de estações. O processo de criação de nova estação é detalhado"
+"2026-06-04 20:21:31",gpt-4o-mini,up,"O que são os parâmetros de QC?","Os parâmetros de QC (Controle de Qualidade) são as ferramentas que permitem configurar, monitorar e revisar a integridade dos dados GNSS processados na plataforma. Eles possibilitam aos administradore"
+"2026-06-04 21:25:23",gpt-4o-mini,down,"o que significa multipath neste contexto?","Esta informação não está disponível no manual."
+"2026-06-04 21:34:32",gpt-4o-mini,down,"o que significa multipath neste contexto ?","Esta informação não está disponível no manual."
+"2026-06-04 21:36:00",gpt-4o-mini,up,"O que é miracaster?","O MIRACaster é um módulo que gerencia a distribuição em tempo real de fluxos de dados GNSS através de um serviço NTRIP caster. Este módulo permite que administradores configurem e mantenham mountpoint"
+"2026-06-11 12:00:27",gpt-4o-mini,down,"como calibro sensor na estação X?","Esta informação não está disponível no manual."
+"2026-06-11 12:26:29",gpt-4o-mini,up,"O que é Miracaster?","O módulo MIRACaster gerencia a distribuição em tempo real de fluxos de dados GNSS por meio de um serviço de caster NTRIP. Esta seção permite que administradores configurem e mantenham pontos de montag"

@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "question": "What is MIRACaster used for?",
+    "expected_keywords": ["caster", "NTRIP", "stream", "data", "distribute"],
+    "section": "MIRACaster",
+    "notes": "Core MIRACaster purpose"
+  },
+  {
+    "id": 2,
+    "question": "How do I add a new mountpoint in MIRACaster?",
+    "expected_keywords": ["mountpoint", "add", "create", "NTRIP"],
+    "section": "MIRACaster",
+    "notes": "Mountpoint management"
+  },
+  {
+    "id": 3,
+    "question": "What is MIRAConverter used for?",
+    "expected_keywords": ["converter", "format", "convert", "RINEX"],
+    "section": "MIRAConverter",
+    "notes": "Core MIRAConverter purpose"
+  },
+  {
+    "id": 4,
+    "question": "How do I request a new user account?",
+    "expected_keywords": ["account", "user", "register", "request", "email"],
+    "section": "",
+    "notes": "User account creation process"
+  },
+  {
+    "id": 5,
+    "question": "What parameters are needed for a customized download?",
+    "expected_keywords": ["download", "parameter", "custom", "format", "interval"],
+    "section": "Download",
+    "notes": "Custom download parameters"
+  },
+  {
+    "id": 6,
+    "question": "What is the GNSS data flow in MIRAnet?",
+    "expected_keywords": ["GNSS", "data", "flow", "station", "receiver"],
+    "section": "",
+    "notes": "Overall system architecture / data flow"
+  },
+  {
+    "id": 7,
+    "question": "What does the Advanced Tools section contain?",
+    "expected_keywords": ["advanced", "tools", "tool"],
+    "section": "Advanced Tools",
+    "notes": "Advanced Tools overview"
+  },
+  {
+    "id": 8,
+    "question": "How do I log in to the registered user interface?",
+    "expected_keywords": ["login", "password", "user", "credentials", "access"],
+    "section": "",
+    "notes": "Login procedure"
+  },
+  {
+    "id": 9,
+    "question": "What file formats does MIRAConverter support?",
+    "expected_keywords": ["RINEX", "format", "file", "output", "input"],
+    "section": "MIRAConverter",
+    "notes": "Supported file formats"
+  },
+  {
+    "id": 10,
+    "question": "What happens when a file goes into quarantine?",
+    "expected_keywords": ["quarantine", "file", "rejected", "invalid", "error"],
+    "section": "",
+    "notes": "Quarantine behavior — key test case"
+  },
+  {
+    "id": 11,
+    "question": "How can I view files in quarantine?",
+    "expected_keywords": ["quarantine", "view", "list", "file"],
+    "section": "",
+    "notes": "Viewing quarantined files"
+  },
+  {
+    "id": 12,
+    "question": "What receiver file extensions are supported by the system?",
+    "expected_keywords": ["extension", "receiver", "file", "format", "raw"],
+    "section": "",
+    "notes": "Supported receiver file types"
+  },
+  {
+    "id": 13,
+    "question": "How do I configure a new GNSS station in MIRAnet?",
+    "expected_keywords": ["station", "configure", "add", "setup", "GNSS"],
+    "section": "Station",
+    "notes": "Station configuration"
+  },
+  {
+    "id": 14,
+    "question": "What information is shown in the Station Equipment Information page?",
+    "expected_keywords": ["equipment", "information", "receiver", "antenna", "station"],
+    "section": "Station > Equipment Information",
+    "notes": "Equipment info page contents"
+  },
+  {
+    "id": 15,
+    "question": "How do I download RINEX data for a specific time interval?",
+    "expected_keywords": ["RINEX", "download", "interval", "time", "date"],
+    "section": "Download",
+    "notes": "RINEX download with time interval"
+  },
+  {
+    "id": 16,
+    "question": "What is the difference between a registered user and a public user?",
+    "expected_keywords": ["registered", "public", "user", "access", "permission"],
+    "section": "",
+    "notes": "User roles / permissions"
+  },
+  {
+    "id": 17,
+    "question": "How do I check the status of a GNSS station?",
+    "expected_keywords": ["status", "station", "online", "offline", "connection"],
+    "section": "Station",
+    "notes": "Station status monitoring"
+  },
+  {
+    "id": 18,
+    "question": "What is the purpose of the MIRAnet back-office?",
+    "expected_keywords": ["back-office", "manage", "station", "administration", "platform"],
+    "section": "",
+    "notes": "Overall platform purpose"
+  },
+  {
+    "id": 19,
+    "question": "How do I reset my password?",
+    "expected_keywords": ["password", "reset", "email", "recover", "change"],
+    "section": "",
+    "notes": "Password recovery"
+  },
+  {
+    "id": 20,
+    "question": "What navigation satellite systems does MIRAnet support?",
+    "expected_keywords": ["GPS", "GLONASS", "Galileo", "BeiDou", "GNSS", "satellite"],
+    "section": "",
+    "notes": "Supported GNSS constellations"
+  }
+]
